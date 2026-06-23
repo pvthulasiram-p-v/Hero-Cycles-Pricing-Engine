@@ -11,20 +11,20 @@ async function main() {
 
   const admin = await prisma.user.upsert({
     where: { email: 'admin@herocycles.com' },
-    update: {},
-    create: { name: 'Anil Mehta', email: 'admin@herocycles.com', passwordHash, role: Role.ADMIN },
+    update: { name: 'Thulasiram P V' },
+    create: { name: 'Thulasiram P V', email: 'admin@herocycles.com', passwordHash, role: Role.ADMIN },
   });
 
   const manager = await prisma.user.upsert({
     where: { email: 'manager@herocycles.com' },
-    update: {},
-    create: { name: 'Priya Sharma', email: 'manager@herocycles.com', passwordHash, role: Role.PRICING_MANAGER },
+    update: { name: 'Nikikal Rani' },
+    create: { name: 'Nikikal Rani', email: 'manager@herocycles.com', passwordHash, role: Role.PRICING_MANAGER },
   });
 
   const sales = await prisma.user.upsert({
     where: { email: 'sales@herocycles.com' },
-    update: {},
-    create: { name: 'Rahul Verma', email: 'sales@herocycles.com', passwordHash, role: Role.SALESPERSON },
+    update: { name: 'Payal Rajput' },
+    create: { name: 'Payal Rajput', email: 'sales@herocycles.com', passwordHash, role: Role.SALESPERSON },
   });
 
   console.log('✓ Users created:', { admin: admin.email, manager: manager.email, sales: sales.email });
